@@ -1,0 +1,23 @@
+body {
+  font-family: Roboto, sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark {
+  background-color: #0f0c1c;
+  color: #f8fafc;
+}
+
+body.dark .dark-surface {
+  background-color: #131021;
+}
+
+body.dark .Login {
+  color: white;
+}
+
+body.dark .Login:hover {
+  background-color: #4d545e;
+}

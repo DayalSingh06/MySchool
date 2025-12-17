@@ -1,0 +1,135 @@
+body {
+  font-family: Roboto, sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark {
+  background-color: #0f0c1c;
+  color: #f8fafc;
+}
+
+body.dark .dark-surface {
+  background-color: #131021;
+}
+
+.search {
+  border: 1px solid #e6e9f0;
+  caret-color: #000;
+  color: #202c57;
+}
+
+body.dark .search {
+  color: #b8b6bf;
+  caret-color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.search::placeholder {
+  font-family: Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 21px;
+  color: #9da2b0;
+}
+
+body.dark .search::placeholder {
+  font-family: Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 21px;
+  color: #9da2b0;
+}
+
+body.dark .SearchButton {
+  color: #696678;
+}
+
+.DropList {
+  font-family: Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 21px;
+  color: rgb(81, 91, 115);
+  border-color: #e9edf5;
+}
+
+.Academic {
+  border: 1px solid #e6e9f0;
+}
+
+body.dark .Academic {
+  color: #b8b6bf;
+  background-color: #131021;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+body.dark .list:hover {
+  background-color: #374151;
+}
+
+.popUp {
+  background-color: #ffffff;
+}
+
+body.dark .popUp {
+  background-color: #131021;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.BottomBorder {
+  border-bottom: 1px solid #e6e9f0;
+}
+
+body.dark .BottomBorder {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.borders {
+  border: 1px solid #e9edf5;
+}
+
+body.dark .borders {
+  border: 0.5px solid rgba(255, 255, 255, 0.06);
+}
+
+.AddNew {
+  font-size: 17.5px;
+  line-height: 17px;
+  font-weight: 500;
+}
+
+body.dark .AddNew {
+  color: #f0f0f2;
+}
+
+body.dark .AfterDark {
+  color: #b8b6bf;
+}
+
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.profile-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a; /* dark text */
+  line-height: 1.2;
+}
+
+.profile-role {
+  font-size: 14px;
+  font-weight: 500;
+  color: #2563eb; /* blue administrator */
+  line-height: 1.2;
+}
+
+/* 🌙 Dark mode */
+body.dark .profile-name {
+  color: #f8fafc;
+}
+
+body.dark .profile-role {
+  color: #60a5fa;
+}
